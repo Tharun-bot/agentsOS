@@ -13,7 +13,7 @@ Enterprise Knowledge Graph-Augmented Retrieval (KG-RAG) Q&A application. A full-
 - **Frontend**: React + Vite, TailwindCSS, Recharts, Wouter
 - **API framework**: Express 5
 - **Database**: PostgreSQL + Drizzle ORM
-- **AI**: Gemini (via Replit AI Integrations), with Llama fallback routing
+- **AI**: Gemini, with Llama fallback routing
 - **Auth**: JWT (jsonwebtoken + crypto)
 - **Validation**: Zod (`zod/v4`), `drizzle-zod`
 - **API codegen**: Orval (from OpenAPI spec)
@@ -30,7 +30,7 @@ Enterprise Knowledge Graph-Augmented Retrieval (KG-RAG) Q&A application. A full-
 ## Architecture
 
 ### Artifacts
-- `artifacts/kg-rag-app` — React + Vite frontend (port assigned by Replit, base path `/`)
+- `artifacts/kg-rag-app` — React + Vite frontend 
 - `artifacts/api-server` — Express API server (port 8080, base path `/api`)
 
 ### Libraries
@@ -38,7 +38,7 @@ Enterprise Knowledge Graph-Augmented Retrieval (KG-RAG) Q&A application. A full-
 - `lib/api-client-react` — Generated React Query hooks
 - `lib/api-zod` — Generated Zod validation schemas
 - `lib/db` — Drizzle ORM schema + database client
-- `lib/integrations-gemini-ai` — Replit Gemini AI integration
+- `lib/integrations-gemini-ai` — Gemini AI integration
 
 ### Database Schema
 - `users` — Users with roles (Executive, Junior_Dev) and hashed passwords
@@ -55,7 +55,7 @@ Enterprise Knowledge Graph-Augmented Retrieval (KG-RAG) Q&A application. A full-
 - Vector-like search using TF-IDF term matching
 - Graph expansion using entity co-occurrence analysis
 - Sources returned as structured citations with relevance scores
-- Real Gemini AI responses via Replit AI Integrations (no API key needed)
+- Real Gemini AI responses via AI Integrations (no API key needed)
 
 ### Demo Users
 - `ceo_alice` / `SecurePass123` — Executive role (all documents)
